@@ -24,6 +24,23 @@
 
   .note-top{background:#1c1620;color:#cfc9c4;text-align:center;font-size:.72rem;padding:10px;letter-spacing:.14em;text-transform:uppercase}
 
+  /* HEADER */
+  .site-header{position:sticky;top:0;z-index:100;background:rgba(246,245,242,.88);backdrop-filter:blur(10px);border-bottom:1px solid #e7e3dd}
+  .site-header-inner{max-width:1180px;margin:0 auto;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+  .site-logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .site-logo svg{width:38px;height:auto}
+  .site-logo .brand{font-weight:600;font-size:1.05rem;color:var(--verde-prof);letter-spacing:.02em}
+  .site-logo .brand span{font-weight:300;color:var(--verde)}
+  .portal-btn{display:inline-flex;align-items:center;gap:8px;background:transparent;color:var(--verde-prof);border:1.5px solid var(--verde);padding:10px 22px;border-radius:40px;text-decoration:none;font-weight:500;font-size:.9rem;letter-spacing:.02em;transition:all .25s;white-space:nowrap}
+  .portal-btn:hover{background:var(--verde);color:#fff}
+  .portal-btn svg{width:16px;height:16px}
+  @media(max-width:640px){
+    .site-header-inner{padding:14px 20px}
+    .site-logo .brand{font-size:.95rem}
+    .portal-btn{padding:9px 16px;font-size:.82rem}
+    .portal-btn .btn-text-long{display:none}
+  }
+
   /* HERO */
   .hero{max-width:1180px;margin:0 auto;padding:96px 40px 80px;display:grid;grid-template-columns:1.15fr .85fr;gap:70px;align-items:center}
   .eyebrow{font-size:.78rem;letter-spacing:.32em;text-transform:uppercase;color:var(--verde);font-weight:600;margin-bottom:28px;display:flex;align-items:center;gap:14px}
@@ -98,6 +115,30 @@
 <body>
 
 <div class="note-top">Mockup de presentación · Blossom Wellness Solutions · Editorial Sereno v2</div>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="site-header-inner">
+    <a href="#" class="site-logo">
+      <svg viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg">
+        <g fill="none" stroke="#6D887B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="100,20 169,60 169,140 100,180 31,140 31,60" stroke-width="2.6"/>
+          <path d="M100 128 L100 180"/>
+          <path d="M100 126 C90 104 90 76 100 56 C110 76 110 104 100 126 Z"/>
+          <path d="M100 128 C83 116 72 90 78 66 C97 80 108 104 100 128 Z"/>
+          <path d="M100 128 C117 116 128 90 122 66 C103 80 92 104 100 128 Z"/>
+          <path d="M100 128 C80 130 58 124 46 108 C68 98 96 106 100 128 Z"/>
+          <path d="M100 128 C120 130 142 124 154 108 C132 98 104 106 100 128 Z"/>
+        </g>
+      </svg>
+      <span class="brand">blossom <span>wellness solutions</span></span>
+    </a>
+    <a href="https://form.blossomws.com/login" target="_blank" rel="noopener noreferrer" class="portal-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+      <span class="btn-text-long">Portal del equipo</span>
+    </a>
+  </div>
+</header>
 
 <!-- HERO -->
 <section class="hero">
